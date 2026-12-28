@@ -1,0 +1,10 @@
+# Local brief, not published
+/Ворота для хронометражу спринту ТД.md
+/images/
+
+# Build output
+.pio/
+.vscode/
+node_modules/
+/web/dist/
+/CLAUDE.md
